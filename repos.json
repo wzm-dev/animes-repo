@@ -1,0 +1,15 @@
+{
+  "id": "meusite",              // único, sem espaço
+  "name": "Meu Site de Anime",  // nome de exibição
+  "baseUrl": "https://exemplo.com",
+  "catalogPath": "/",           // path da página de catálogo (relativo ao baseUrl)
+  "searchPath": "/?s={query}",  // path de busca, com {query} pra substituir
+  "selectors": {
+    "item": "article",          // cada card/linha do catálogo
+    "title": "h3",              // título dentro do item (ou "h3 a")
+    "link": "a",                // link dentro do item
+    "image": "img"              // (opcional) fallback simples, extractImageSrc já cobre lazy-load
+  },
+    "episodeSelector": "[class*=\"episodio\"], a[href*=\"episodio\"]",
+    "videoSelectors": ["iframe[src*=\"video\"]", "source[src]", "video[src]"]
+  }
